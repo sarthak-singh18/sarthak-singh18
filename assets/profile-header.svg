@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">Sarthak Singh — Software Developer</title>
+  <desc id="desc">A dark navy banner with connected system nodes and gold accents. Build with curiosity. Engineer with intent.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101b2c"/><stop offset="1" stop-color="#080f1b"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#26384e" stroke-width="0.7" opacity="0.38"/></pattern>
+  </defs>
+  <rect width="1280" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1280" height="320" rx="18" fill="url(#grid)"/>
+  <path d="M52 66H108" stroke="#e1bd77" stroke-width="3"/>
+  <text x="52" y="105" fill="#c2cddd" font-family="Segoe UI,Arial,sans-serif" font-size="15" letter-spacing="4">SOFTWARE DEVELOPER / CSE '28</text>
+  <text x="48" y="183" fill="#f5f1e9" font-family="Segoe UI,Arial,sans-serif" font-size="68" font-weight="700" letter-spacing="-2">Sarthak Singh</text>
+  <text x="52" y="229" fill="#adbacd" font-family="Segoe UI,Arial,sans-serif" font-size="22">Build with curiosity. Engineer with intent.</text>
+  <text x="52" y="279" fill="#e1bd77" font-family="Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="2.5">BACKEND SYSTEMS · WEB APPLICATIONS · APPLIED ML</text>
+  <g fill="none" stroke="#3b5872" stroke-width="1.5">
+    <path d="M883 83L1016 52L1169 113L1119 251L951 270L839 183Z"/>
+    <path d="M883 83L1009 160L1016 52M1169 113L1009 160L1119 251M951 270L1009 160L839 183"/>
+    <circle cx="1009" cy="160" r="55" stroke="#e1bd77" opacity="0.24"/>
+    <circle cx="1009" cy="160" r="74" stroke="#e1bd77" opacity="0.12"/>
+  </g>
+  <g fill="#101b2c" stroke="#758da6" stroke-width="2">
+    <circle cx="883" cy="83" r="10"/><circle cx="1016" cy="52" r="7"/><circle cx="1169" cy="113" r="10"/>
+    <circle cx="1119" cy="251" r="9"/><circle cx="951" cy="270" r="7"/><circle cx="839" cy="183" r="9"/>
+  </g>
+  <rect x="987" y="138" width="44" height="44" rx="10" fill="#e1bd77"/>
+  <path d="M1002 150L993 160L1002 170M1016 150L1025 160L1016 170" fill="none" stroke="#101b2c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M52 319H1228" stroke="#e1bd77" stroke-opacity="0.25"/>
+</svg>
